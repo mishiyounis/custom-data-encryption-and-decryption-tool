@@ -1,4 +1,6 @@
                   CUSTOM DATA ENCRYTION AND DECRYPTION TOOL
+● For encryption and decryption i used ceaser cypher.
+
  FEATURES:
 - Encrypt data
 - Decrypt data
